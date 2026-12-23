@@ -46,7 +46,7 @@ const subjects = {
     name: 'Pháp luật đại cương',
     heading: ['Ôn tập Pháp luật', 'đại cương'],
     intro: 'Luyện trắc nghiệm theo sáu chương của học phần SP1007, có tình huống và căn cứ trong lời giải.',
-    bank: [...lawQuestions, ...lawFinalPractice],
+    bank: [...lawQuestions, ...lawFinalPractice, ...lawAdditionalQuestions],
     quotas: [7, 8, 9, 7, 5, 4],
     topics: lawTopics,
     flashcards: lawFlashcards,
@@ -461,7 +461,7 @@ function renderNotes() {
       <h3>${note.title}</h3><p>${note.hint}</p>
       <div class="chain">${note.chain.map(item => `<span>${item}</span>`).join(icon('arrow'))}</div>
       <dl class="pairs">${note.pairs.map(([clue, meaning]) => `<div><dt>${clue}</dt><dd>${meaning}</dd></div>`).join('')}</dl>
-      ${note.article ? questionSource(note.topic, note.article) : ''}
+      ${note.article ? questionSource(note.topic, note.article, note.source) : ''}
       </article>`).join('')}</div>
     </section>
     <section class="panel study-sources" aria-labelledby="study-sources-title">

@@ -22,6 +22,9 @@ const lawSources = [
   ["Hướng dẫn áp dụng án treo · VBHN 03/VBHN-TANDTC","https://hethongphapluat.com/van-ban-hop-nhat-03-vbhn-tandtc-nam-2025-hop-nhat-nghi-quyet-huong-dan-ap-dung-dieu-65-cua-bo-luat-hinh-su-ve-an-treo-do-toa-an-nhan-dan-toi-cao-ban-hanh"],
   ["Bộ luật Tố tụng hình sự · VBHN 172/2026/VBHN-LQ-VPQH","https://vanban.chinhphu.vn/?docid=219888&pageid=27160"],
   ["SP1007 · Đề cuối kỳ HK211, ca 3 (bản công khai)","https://www.scribd.com/document/1047427378/SP1007-CuoiKi-HK211-Ca3-14h-DapAn-250611-101723-250817-182129"],
+  ["Luật Xử lý vi phạm hành chính · Bản ban hành năm 2012","https://vanban.chinhphu.vn/?docid=163070&pageid=27160"],
+  ["Luật Hôn nhân và gia đình · VBHN 121/VBHN-VPQH","https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-121-vbhn-vpqh-46059.htm"],
+  ["Hướng dẫn chia tài sản khi ly hôn · TTLT 01/2016","https://congbao.chinhphu.vn/tai-ve-van-ban-so-01-2016-ttlt-tandtc-vksndtc-btp-18918-13453?format=pdf#page=7"],
 ];
 
 const lawQuestions = [
@@ -583,6 +586,33 @@ const lawNotes = [
     pairs: [["Thấy trước, mong muốn","Cố ý trực tiếp"],["Thấy trước, để mặc","Cố ý gián tiếp"],["Thấy trước, tin tránh được","Vô ý vì quá tự tin"],["Không thấy trước dù phải và có thể thấy","Vô ý do cẩu thả"]],
   },
   {
+    topic: 1,
+    title: 'Hình sự · Chọn tội danh, khoanh đúng khung',
+    hint: 'Gạch hành vi làm tài sản rời khỏi người quản lý, rồi gạch giá trị hoặc tình tiết định khung. Ghi riêng mức cao nhất và mức Tòa thực tế tuyên.',
+    chain: ['Cách chiếm đoạt', 'Điều và khoản', 'Trần của khung', 'Loại tội phạm'],
+    pairs: [
+      ['Gian dối khiến chủ tài sản giao tài sản', 'Đối chiếu lừa đảo theo Điều 174.'],
+      ['Nhận hợp pháp rồi dùng thủ đoạn để chiếm đoạt', 'Đối chiếu lạm dụng tín nhiệm theo Điều 175.'],
+      ['Trần đúng 3, 7 hoặc 15 năm tù', 'Lần lượt ít nghiêm trọng, nghiêm trọng hoặc rất nghiêm trọng.'],
+      ['Trần 20 năm tù', 'Tội đặc biệt nghiêm trọng. Muốn biết Tòa nào xử thì đọc thêm quy định tố tụng.'],
+    ],
+    article: 'Điều 9, 174 và 175 BLHS',
+  },
+  {
+    topic: 1,
+    title: 'Hình sự · Tìm đúng cấp xét xử và mốc kháng cáo',
+    hint: 'Tách câu hỏi về thẩm quyền sơ thẩm khỏi câu hỏi xét lại bản án. Với kháng cáo, gạch rõ bản án hay quyết định và bị cáo có mặt hay vắng mặt.',
+    chain: ['Tòa nào có thẩm quyền?', 'Sơ thẩm hay phúc thẩm?', 'Tính hạn từ mốc nào?'],
+    pairs: [
+      ['Tội đặc biệt nghiêm trọng có trần đúng 20 năm tù', 'Có thể thuộc Tòa án nhân dân khu vực. Kiểm tra ngoại lệ và thẩm quyền quân sự.'],
+      ['Bị cáo có mặt khi tuyên án', 'Kháng cáo bản án sơ thẩm trong 15 ngày kể từ ngày tuyên án.'],
+      ['Bị cáo vắng mặt', 'Tính hạn 15 ngày từ ngày nhận bản án hoặc ngày niêm yết theo luật.'],
+      ['Lời nhận tội đứng một mình', 'Không dùng làm chứng cứ duy nhất để buộc tội hoặc kết tội.'],
+    ],
+    article: 'Điều 98, 268, 330 và 333 BLTTHS',
+    source: 11,
+  },
+  {
     topic: 2,
     title: "Chia thừa kế theo bốn bước",
     hint: "Vẽ sơ đồ người sống ở thời điểm mở thừa kế. Ghi rõ phần tài sản của người chết trước khi làm bất kỳ phép chia nào.",
@@ -595,6 +625,34 @@ const lawNotes = [
     hint: "Ghi hai phép tính riêng. Mức sàn tính trên một suất pháp luật giả định. Thế vị tính trên phần của cả nhánh.",
     chain: ["Tính suất giả định","Kiểm tra người được bảo đảm","Tính phần thiếu hoặc chia trong nhánh"],
     pairs: [["Cha mẹ, vợ chồng, con chưa thành niên, con thành niên không có khả năng lao động","Xét mức sàn Điều 644 nếu đủ điều kiện"],["Suất pháp luật 300 triệu, di chúc cho 120 triệu","Mức sàn 200 triệu, bù 80 triệu"],["Một suất thế vị 300 triệu, có hai cháu đủ điều kiện","Mỗi cháu 150 triệu"],["Cha/mẹ cháu chết sau thời điểm mở thừa kế","Xử lý suất đã phát sinh trong di sản của họ, không tính thế vị chỉ vì chết trước khi chia"]],
+  },
+  {
+    topic: 2,
+    title: 'Ly hôn · Lần theo nguồn tiền',
+    hint: 'Lập bảng ba cột cho từng tài sản: hình thành khi nào, tiền từ đâu, chứng cứ gì. Ghi riêng giá trị gốc, tiền khai thác và khoản riêng đã góp vào tài sản chung.',
+    chain: ['Xem chế độ tài sản', 'Lần theo nguồn tiền', 'Tách chung, riêng và phần góp'],
+    pairs: [
+      ['Chỉ một người đứng tên', 'Đọc hợp đồng mua, văn bản tặng cho và dòng tiền. Khi tranh chấp mà không có căn cứ chứng minh là riêng thì coi là chung.'],
+      ['Bán tài sản riêng rồi mua tài sản khác hoàn toàn bằng số tiền đó', 'Có thể chứng minh tài sản thay thế là riêng bằng chuỗi chứng từ. Kiểm tra có nhập vào tài sản chung hay chưa.'],
+      ['Tiền thuê từ căn nhà riêng', 'Theo chế độ luật định, thường là tài sản chung. Kiểm tra ngoại lệ sau khi chia tài sản chung trong thời kỳ hôn nhân.'],
+      ['Ly thân hoặc mới nộp đơn ly hôn', 'Đối chiếu ngày bản án hoặc quyết định ly hôn có hiệu lực. Trong thời gian đó vẫn phải xét nguồn hình thành tài sản.'],
+    ],
+    article: 'Điều 33, 34, 40, 43, 46 và 57',
+    source: 14,
+  },
+  {
+    topic: 2,
+    title: 'Ly hôn · Tách phần được hưởng và tiền phải bù',
+    hint: 'Xác định phần riêng được thanh toán và nghĩa vụ chung, rồi mới áp tỷ lệ đề cho trên phần đem chia. So giá trị hiện vật được giao với phần giá trị được hưởng.',
+    chain: ['Xác định phần đem chia', 'Tính phần mỗi bên', 'So giá trị hiện vật và bù chênh lệch'],
+    pairs: [
+      ['Một bên nội trợ và chăm con', 'Tính công sức lao động trong gia đình. Khi đề chưa chốt tỷ lệ, đọc thêm hoàn cảnh, nghề nghiệp và lỗi.'],
+      ['Nhận chiếc xe 600 triệu, suất được hưởng 400 triệu', 'Bù 200 triệu cho bên kia nếu chiếc xe là hiện vật duy nhất được giao cho mình.'],
+      ['Chỉ một người ký giấy vay', 'Xem tiền vay có đáp ứng nhu cầu thiết yếu của gia đình hay phục vụ việc riêng.'],
+      ['Hai bên tự phân công ai trả ngân hàng', 'Kiểm tra ngân hàng có đồng ý thay đổi nghĩa vụ hay không.'],
+    ],
+    article: 'Điều 37, 45, 59 và 60',
+    source: 14,
   },
   {
     topic: 3,

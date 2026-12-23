@@ -32,19 +32,31 @@ const lawTheory = [
   },
   {
     title: 'Hình sự, tố tụng và phòng, chống tham nhũng',
-    focus: 'Tách dấu hiệu tội phạm, mốc thực hiện hành vi, cách tổng hợp hình phạt và điều kiện án treo.',
+    focus: 'Đọc tình huống để nhận diện tội danh, xác định khung và loại tội phạm, rồi xét thẩm quyền, trình tự xét xử và hình phạt.',
     references: [1, 7, ['Bộ luật Tố tụng hình sự · VBHN 172/2026', 'https://vanban.chinhphu.vn/?docid=219888&pageid=27160'], ['Nghị quyết sửa đổi hướng dẫn về án treo · 01/2022/NQ-HĐTP', 'https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-01-2022-nq-hdtp-37115.htm']],
     sections: [
       ['Dấu hiệu và cấu thành tội phạm', [
         ['Dấu hiệu', 'Xét hành vi nguy hiểm cho xã hội được Bộ luật Hình sự quy định, có lỗi, do chủ thể chịu trách nhiệm hình sự thực hiện và xâm phạm quan hệ được luật bảo vệ.'],
         ['Bốn yếu tố', 'Khách thể là quan hệ bị xâm phạm. Mặt khách quan là biểu hiện bên ngoài. Chủ thể là người hoặc pháp nhân thương mại trong trường hợp luật định. Mặt chủ quan gồm lỗi và các dấu hiệu như mục đích, động cơ khi có liên quan.'],
-        ['Phân loại', 'Nhìn mức cao nhất của khung hình phạt áp dụng cho tội đó. Các mốc tù lần lượt là đến 3 năm, trên 3 đến 7 năm, trên 7 đến 15 năm và trên 15 năm. Nhóm đặc biệt nghiêm trọng còn có thể có tù chung thân hoặc tử hình. Điều 9.'],
         ['Đọc dấu hiệu lỗi', 'Mong hậu quả là cố ý trực tiếp. Thấy trước và để mặc là cố ý gián tiếp. Thấy trước nhưng tin tránh được là vô ý vì quá tự tin. Không thấy trước dù phải và có thể thấy là vô ý do cẩu thả. Điều 10–11.'],
+      ]],
+      ['Nhận diện tội danh và phân loại tội phạm', [
+        ['Tội danh → khung → loại', 'Chọn tội danh theo hành vi, lỗi và các dấu hiệu luật quy định. Sau đó chọn đúng khoản dựa trên dữ kiện định khung, chẳng hạn giá trị tài sản. Cuối cùng lấy mức cao nhất của khung đó để phân loại. Một tội danh có thể có nhiều khung, thuộc các loại khác nhau.'],
+        ['Trộm cắp, cướp giật, cướp, cưỡng đoạt', 'Xem cách tài sản rời người quản lý. Lấy lén gợi trộm cắp. Giật công khai và bất ngờ gợi cướp giật. Dùng vũ lực, đe dọa dùng vũ lực ngay tức khắc hoặc làm nạn nhân không thể chống cự nhằm chiếm đoạt gợi cướp. Đe dọa sẽ dùng vũ lực hoặc uy hiếp tinh thần để chiếm đoạt cần đối chiếu tội cưỡng đoạt. Điều 168, 170, 171 và 173 BLHS.'],
+        ['Lừa đảo, lạm dụng tín nhiệm và nợ quá hạn', 'Vẽ mốc gian dối, giao tài sản và chiếm đoạt. Nếu gian dối khiến người bị hại giao tài sản, xét Điều 174. Nếu ban đầu nhận tài sản qua vay, mượn, thuê hoặc hợp đồng rồi mới có hành vi chiếm đoạt theo luật, xét Điều 175. Quá hạn thanh toán là dữ kiện cần làm rõ cùng mục đích sử dụng tài sản, khả năng trả và hành vi của người nhận tài sản.'],
+        ['Ngưỡng Điều 9', 'Với mức cao nhất là tù có thời hạn, đến 3 năm là ít nghiêm trọng, trên 3 đến 7 năm là nghiêm trọng, trên 7 đến 15 năm là rất nghiêm trọng, trên 15 đến 20 năm là đặc biệt nghiêm trọng. Khung có mức cao nhất là phạt tiền hoặc cải tạo không giam giữ thuộc nhóm ít nghiêm trọng. Khung có mức cao nhất là tù chung thân hoặc tử hình thuộc nhóm đặc biệt nghiêm trọng.'],
       ]],
       ['Giai đoạn thực hiện và tố tụng hình sự', [
         ['Giai đoạn', 'Chuẩn bị là tạo điều kiện thực hiện. Chưa đạt là đã cố ý thực hiện nhưng không đến cùng do nguyên nhân ngoài ý muốn. Hoàn thành là đã đủ dấu hiệu của cấu thành tội phạm tương ứng.'],
         ['Tự ý nửa chừng chấm dứt', 'Tự dừng dù không có gì cản trở. Có thể được miễn trách nhiệm về tội định phạm, nhưng vẫn xét hành vi đã thực hiện nếu đủ cấu thành tội khác. Điều 14–16.'],
         ['Tố tụng', 'Nhớ trình tự khái quát khởi tố → điều tra → truy tố → xét xử. Trách nhiệm chứng minh tội phạm thuộc cơ quan có thẩm quyền tiến hành tố tụng. Người bị buộc tội có quyền nhưng không buộc phải chứng minh mình vô tội.'],
+      ]],
+      ['Xét xử sơ thẩm và phúc thẩm', [
+        ['Ai truy tố, ai xét xử?', 'Viện kiểm sát quyết định truy tố và thực hành quyền công tố tại phiên tòa. Hội đồng xét xử của Tòa án thẩm tra chứng cứ, nghe tranh luận, nghị án và tuyên án. Xét thủ tục phiên tòa và nghị án tại Điều 306–327 BLTTHS.'],
+        ['Tòa nào xét xử sơ thẩm?', 'Kiểm tra thẩm quyền theo cấp và theo lãnh thổ. Tòa án nhân dân khu vực có thể xét xử cả tội đặc biệt nghiêm trọng có khung cao nhất đến 20 năm tù. Kiểm tra riêng các trường hợp thuộc Tòa án cấp tỉnh hoặc Tòa án quân sự. Về lãnh thổ, thông thường chọn Tòa nơi thực hiện tội phạm. Nếu thực hiện ở nhiều nơi hoặc không rõ nơi thực hiện, xét Tòa nơi kết thúc điều tra. Điều 268–273 BLTTHS.'],
+        ['Giới hạn và chứng cứ', 'Tòa có thể xét xử theo khoản khác trong cùng điều luật hoặc về tội khác bằng hoặc nhẹ hơn tội đã truy tố. Muốn xét xử về tội danh nặng hơn, áp dụng thủ tục tại khoản 3 Điều 298. Hội đồng xét xử nghị án dựa trên chứng cứ, tài liệu đã được thẩm tra tại phiên tòa. Lời nhận tội không thể là chứng cứ duy nhất để kết tội. Điều 98, 298 và 326 BLTTHS.'],
+        ['Khi nào có phúc thẩm?', 'Xét bản án sơ thẩm chưa có hiệu lực hoặc quyết định sơ thẩm thuộc trường hợp bị kháng cáo, kháng nghị. Bị cáo có mặt có 15 ngày để kháng cáo bản án từ ngày tuyên. Nếu vắng mặt thì tính từ ngày nhận bản án hoặc ngày niêm yết theo luật. Điều 330–333 BLTTHS.'],
+        ['Mốc văn bản', 'Các điều luật và tình huống ở đây dùng mốc ôn tập tháng 12/2026 của app. Đề cho thời điểm từ 01/03/2027 cần đối chiếu bộ luật mới và quy định chuyển tiếp.'],
       ]],
       ['Hình phạt và cách tổng hợp', [
         ['Loại hình phạt', 'Phân biệt hình phạt chính với bổ sung. Mỗi tội có một hình phạt chính và có thể kèm hình phạt bổ sung. Phạt tiền và trục xuất có thể là chính hoặc bổ sung tùy quy định. Điều 32.'],
@@ -63,8 +75,8 @@ const lawTheory = [
   },
   {
     title: 'Dân sự, tố tụng dân sự và thừa kế',
-    focus: 'Nhận diện chủ thể và quyền tài sản trước, rồi tính đúng khối di sản, số suất và phần phải bù.',
-    references: [2, 6, ['Bộ luật Tố tụng dân sự · VBHN 99/VBHN-VPQH', 'https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-99-vbhn-vpqh-46013/58609.htm']],
+    focus: 'Xác định quyền tài sản, tính đúng khối di sản và phân biệt tài sản chung, tài sản riêng khi ly hôn.',
+    references: [2, 6, 14, 15, ['Bộ luật Tố tụng dân sự · VBHN 99/VBHN-VPQH', 'https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-99-vbhn-vpqh-46013/58609.htm']],
     sections: [
       ['Đối tượng điều chỉnh và chủ thể', [
         ['Đối tượng và phương pháp', 'Luật dân sự điều chỉnh quan hệ tài sản và nhân thân. Các bên bình đẳng, tự do ý chí, độc lập về tài sản và tự chịu trách nhiệm.'],
@@ -74,6 +86,14 @@ const lawTheory = [
       ['Tài sản và quyền sở hữu', [
         ['Bốn nhóm tài sản', 'Vật, tiền, giấy tờ có giá và quyền tài sản. Cần phân biệt động sản và bất động sản khi bài đặt mốc thời hiệu. Điều 105 và 107.'],
         ['Ba quyền của chủ sở hữu', 'Chiếm hữu là nắm giữ, chi phối. Sử dụng là khai thác công dụng hoặc hưởng hoa lợi, lợi tức. Định đoạt là quyết định chuyển quyền hoặc số phận của tài sản. Điều 158, 179, 189 và 192.'],
+      ]],
+      ['Tài sản chung, tài sản riêng khi ly hôn', [
+        ['Chế độ tài sản', 'Kiểm tra vợ chồng có thỏa thuận hợp lệ về chế độ tài sản trước khi kết hôn hay không. Khi áp dụng chế độ luật định, ưu tiên thỏa thuận chia của vợ chồng. Nếu không thỏa thuận được, Tòa án giải quyết khi có yêu cầu. Điều 47 và khoản 1 Điều 59 Luật Hôn nhân và gia đình.'],
+        ['Nguồn gốc và chứng cứ', 'Lương và thu nhập kinh doanh trong hôn nhân thường là tài sản chung. Tài sản có trước hôn nhân, được tặng hoặc thừa kế riêng, hoặc hình thành từ tài sản riêng có thể thuộc riêng một bên. Khi tranh chấp, chứng cứ có thể gồm văn bản tặng cho, chứng từ mua bán và sao kê. Nếu không có căn cứ chứng minh là riêng, tài sản tranh chấp được coi là chung. Điều 33, 34 và 43.'],
+        ['Tài sản gốc, tiền khai thác và phần góp riêng', 'Ví dụ căn nhà được thừa kế riêng và tiền cho thuê nhà cần xét riêng từng khoản. Tiền thuê trong hôn nhân thường là tài sản chung, trừ ngoại lệ như khoản 1 Điều 40. Nếu đã sáp nhập, trộn lẫn tài sản riêng với tài sản chung và có yêu cầu chia, xem phần giá trị đã đóng góp và thỏa thuận của hai bên. Điều 33, 40, 43, 46 và khoản 4 Điều 59.'],
+        ['Nghĩa vụ chung, nghĩa vụ riêng', 'Đọc mục đích khoản nợ, người tham gia giao dịch và việc sử dụng tài sản. Một bên vay để đáp ứng nhu cầu thiết yếu của gia đình có thể phát sinh nghĩa vụ chung. Việc ly hôn không tự chấm dứt nghĩa vụ với bên cho vay. Điều 37, 45 và 60.'],
+        ['Tỷ lệ chia và bù chênh lệch', 'Tòa án lấy nguyên tắc chia đôi làm căn cứ và xem xét hoàn cảnh, công sức đóng góp (kể cả việc nội trợ), lợi ích nghề nghiệp và lỗi vi phạm quyền, nghĩa vụ vợ chồng. Nếu một bên được giao hiện vật vượt phần được hưởng, bên đó thanh toán chênh lệch. Khoản 2 và 3 Điều 59, Điều 64.'],
+        ['Tài sản của gia đình sống chung', 'Xác định phần của vợ chồng trong tài sản chung của cả gia đình. Nếu phần này không xác định được, xem công sức của vợ chồng đối với tài sản và đời sống chung. Điều 61 và 62.'],
       ]],
       ['Tính thừa kế theo trình tự', [
         ['1. Tính tiền để chia', 'Xác định phần tài sản thuộc người chết trong tài sản chung, cộng tài sản riêng, rồi thanh toán nghĩa vụ và chi phí liên quan. Không đưa phần của đồng sở hữu vào khối di sản. Điều 612, 615 và 658.'],
