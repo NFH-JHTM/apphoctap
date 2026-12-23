@@ -1,0 +1,148 @@
+const philosophyScenarios = [
+  [0, 'Hai người đều tin có thể tìm ra nguyên nhân cháy hàng. Một người cho rằng nguyên nhân có thật bên ngoài suy nghĩ, người kia cho rằng thực tại phụ thuộc vào tinh thần. Điểm họ đang bất đồng thuộc mặt nào?', [
+    ['Mặt thứ nhất, về vật chất và ý thức', null],
+    ['Mặt thứ hai, về khả năng nhận thức thế giới', 'Cả hai đã cùng thừa nhận có thể tìm hiểu. Điểm khác là cái nào giữ vai trò quyết định.'],
+    ['Phương pháp kiểm tra tri thức bằng thực tiễn', 'Đề chưa so sánh hai cách kiểm tra nhận định.'],
+    ['Cách phân biệt nhận thức cảm tính và lý tính', 'Hai người không tranh luận về hai giai đoạn nhận thức.'],
+  ], 'Đọc vế họ đồng ý và vế họ bất đồng. Bất đồng nằm ở việc thực tại có độc lập với ý thức hay không.'],
+  [0, 'Một nhóm khảo sát nói “giá trị cần được kiểm chứng từ thực tế”. Sau đó, họ biến quan điểm đó thành quy trình thử nghiệm từng bước. Chức năng triết học được dùng trực tiếp khi lập quy trình là gì?', [
+    ['Thế giới quan, vì hình thành cách nhìn về hiện thực', 'Đây là nền tảng ban đầu. Vế hỏi là bước chuyển từ quan niệm sang cách làm cụ thể.'],
+    ['Phương pháp luận, vì định hướng cách tiến hành', null],
+    ['Nhận thức cảm tính, vì thu thập kết quả đo', 'Thiết kế quy trình diễn ra trước việc nhận kết quả.'],
+    ['Khái quát kinh nghiệm, vì tổng kết kết quả thử nghiệm', 'Đề hỏi xây dựng quy trình trước khi thử, chưa nói tổng kết.'],
+  ], 'Cùng một ví dụ có thể liên quan hai chức năng. Phương pháp luận trực tiếp định hướng cách nghiên cứu và hành động.'],
+  [0, 'Hai người nhìn một hồ nước. A cho rằng hồ tồn tại độc lập với người nhìn. B nói hồ chỉ là tập hợp cảm giác của chủ thể. Quan niệm của B gần với lập trường nào?', [
+    ['Duy tâm khách quan, coi tinh thần chung có trước', 'Đề đặt cảm giác cá nhân làm điểm xuất phát, không nêu nguyên lý tinh thần độc lập với cá nhân.'],
+    ['Bất khả tri, phủ nhận khả năng biết bản chất', 'B không chỉ nói về việc có thể biết hồ. B quy sự tồn tại của hồ về cảm giác.'],
+    ['Duy tâm chủ quan, xuất phát từ cảm giác', null],
+    ['Duy vật chất phác, quy sự vật về nước', 'Sự vật trong ví dụ là nước, nhưng luận điểm của B dựa vào cảm giác, không lấy nước làm bản nguyên.'],
+  ], 'Đề nhấn “chỉ là tập hợp cảm giác”, dấu hiệu của duy tâm chủ quan.'],
+  [0, 'Một xưởng đổi công nghệ. Người A lấy ảnh chụp ở một thời điểm rồi coi xưởng luôn như thế. Người B đối chiếu xưởng trước và sau, cùng các bộ phận tác động qua lại. Điểm khác của B là gì?', [
+    ['Dùng phương pháp siêu hình để tách bớt yếu tố', 'Tách và cố định hóa là cách A đang sử dụng ở đây.'],
+    ['Chuyển vấn đề sang phạm vi nhận thức cảm tính', 'B khai thác dữ kiện theo quá trình và mối liên hệ, không chỉ nhìn hình ảnh.'],
+    ['Chọn lập trường duy tâm vì chú ý tới cách tổ chức', 'Cách tổ chức thực tế không cho phép kết luận về lập trường duy tâm.'],
+    ['Xem sự vật trong vận động và các mối liên hệ', null],
+  ], 'Một ảnh chụp có thể hữu ích. Sai ở việc biến lát cắt thành trạng thái bất biến và tách sự vật khỏi liên hệ.'],
+  [1, 'Quán ăn định nâng giá theo kế hoạch. Khi theo dõi khách và chi phí thực tế, chủ quán sửa kế hoạch. Chỉ xét bước dữ liệu làm thay đổi suy nghĩ, quan hệ nào rõ nhất?', [
+    ['Ý thức tác động vật chất bằng thay đổi giá', 'Đây là chiều có thể xuất hiện khi giá mới được thực hiện. Câu hỏi chỉ xét bước sửa suy nghĩ.'],
+    ['Ý thức xây dựng dự đoán về thị trường', 'Dự đoán có thể có, nhưng đề nói dữ kiện thực tế làm thay đổi dự đoán.'],
+    ['Điều kiện vật chất tác động đến ý thức', null],
+    ['Thực tiễn triển khai biến dự định thành kết quả', 'Quán chưa được mô tả như đã triển khai kế hoạch mới.'],
+  ], 'Lần theo chiều mũi tên của vế được hỏi: điều kiện khách quan → thay đổi suy nghĩ và quyết định.'],
+  [1, 'Gia đình thiết kế cách giảm tiền điện rồi thật sự đổi thiết bị, điều chỉnh thói quen và đo được mức tiêu thụ giảm. Vế làm biến đổi điều kiện sử dụng điện minh họa điều gì?', [
+    ['Vật chất tác động đến suy nghĩ qua khoản tiền điện', 'Điều này có thể nói về bước hình thành ý định. Vế được hỏi bắt đầu từ kế hoạch đã có.'],
+    ['Ý thức tác động trở lại vật chất qua thực tiễn', null],
+    ['Ý thức tạo ra sự thay đổi mà chưa cần hành động', 'Đề nêu gia đình đã đổi thiết bị và thói quen.'],
+    ['Số liệu thực tế trực tiếp hình thành giác quan', 'Số liệu dùng để theo dõi kết quả, không hình thành giác quan.'],
+  ], 'Chìa khóa là “thật sự đổi”. Ý định định hướng hoạt động, còn hành động làm biến đổi mức tiêu thụ.'],
+  [1, 'Nước thấm vào tường sau lớp sơn nên chưa ai nhìn thấy. Máy đo về sau phát hiện độ ẩm. Dữ kiện nào làm sáng tỏ tính khách quan của vật chất?', [
+    ['Vết ẩm chỉ xuất hiện sau khi máy hiện chỉ số', 'Đề nêu nước đã thấm từ trước. Máy giúp phát hiện chứ không tạo ra nước.'],
+    ['Vết ẩm đã tồn tại trước khi được phát hiện', null],
+    ['Vết ẩm được xác định bằng cảm giác trực tiếp', 'Đề nói người quan sát dựa vào thiết bị, không chỉ cảm giác.'],
+    ['Vết ẩm xác thực vì mọi người cùng đồng ý', 'Sự đồng ý của người quan sát không phải căn cứ làm cho nước tồn tại.'],
+  ], 'Dấu hiệu trọng tâm là sự tồn tại độc lập với việc đã được cảm nhận hay chưa.'],
+  [1, 'Một người ngồi yên trên xe buýt đang chạy. Kết luận nào đúng nếu so người đó với ghế và với mặt đường?', [
+    ['Đứng im so với ghế, chuyển động so với đường', null],
+    ['Chuyển động so với ghế, đứng im so với đường', 'Phương án đảo hai quan hệ. Người ngồi không đổi vị trí so với ghế.'],
+    ['Đứng im so với cả ghế và mặt đường', 'Vị trí người đó so với mặt đường thay đổi cùng xe.'],
+    ['Chuyển động so với cả ghế và mặt đường', 'Phương án không xét quan hệ người ngồi và ghế.'],
+  ], 'Đứng im chỉ tương đối trong một quan hệ xác định. Chọn vật mốc trước khi kết luận.'],
+
+  [2, 'Vận dụng tục ngữ “Có công mài sắt, có ngày nên kim”, nếu nhấn vào những lần mài lặp lại làm vật dần đạt hình dạng mới, quy luật nào phù hợp nhất?', [
+    ['Thống nhất và đấu tranh của các mặt đối lập', 'Đề không tìm xung đột nội tại làm động lực. Điểm nhấn là tác động nhỏ lặp lại.'],
+    ['Phủ định của phủ định qua nhiều chu kỳ', 'Đề không nêu các chu kỳ kế thừa theo khuynh hướng xoáy ốc.'],
+    ['Chuyển hóa từ thay đổi về lượng sang chất', null],
+    ['Tác động trở lại của kết quả lên nguyên nhân', 'Tình huống không nêu sản phẩm mới tác động ngược lại quá trình mài.'],
+  ], 'Từ khóa là lặp lại, tích lũy và đạt chất mới. Đây là cách liên hệ tục ngữ với quy luật lượng – chất khi đề đặt trọng tâm như vậy.'],
+  [2, '“Góp gió thành bão” được dùng để nói từng khoản tiết kiệm nhỏ cộng dồn. Tới mức đủ tiền, nhóm chuyển từ chỗ chưa thể thuê địa điểm sang có thể mở lớp. Mức tiền đủ được gọi là gì?', [
+    ['Độ, vì đó là cả khoảng tiền đã tích lũy', 'Độ là khoảng giới hạn mà trạng thái cũ còn được giữ, không phải đúng ngưỡng đủ.'],
+    ['Lượng, vì đó là từng khoản đóng góp nhỏ', 'Các khoản là lượng, nhưng đề hỏi vai trò của mốc ngưỡng.'],
+    ['Bước nhảy, vì đó là lúc nhóm tổ chức lớp', 'Tổ chức lớp minh họa sự chuyển trạng thái khi các điều kiện được đáp ứng. Đề hỏi ngưỡng tiền.'],
+    ['Điểm nút, vì đó là ngưỡng chuyển trạng thái', null],
+  ], 'Cùng một chuyện có lượng, độ, điểm nút và bước nhảy. Cụm “mức đủ” gọi tên điểm nút, còn việc chuyển trạng thái gọi tên bước nhảy.'],
+  [2, '“Rút dây động rừng” được ví với việc một đoạn đường tắc làm xe dồn sang các đường lân cận. Nếu đề nhấn hệ quả lan qua nhiều tuyến liên kết thì nguyên lý nào nổi bật?', [
+    ['Nguyên lý về mối liên hệ phổ biến', null],
+    ['Nguyên lý về sự phát triển', 'Có biến đổi nhưng đề không hỏi khuynh hướng vận động đi lên.'],
+    ['Quy luật lượng – chất ở từng tuyến đường', 'Tình huống không yêu cầu tìm ngưỡng mà lượng xe làm đổi chất.'],
+    ['Quy luật mâu thuẫn trong mỗi tuyến đường', 'Câu hỏi nhấn tác động giữa các tuyến, không phân tích mặt đối lập bên trong.'],
+  ], 'Từ khóa là lan qua các liên hệ. Một thay đổi trong mạng lưới có thể tác động sang những yếu tố khác.'],
+  [2, 'Câu “Đi một ngày đàng, học một sàng khôn” gợi ý để người học đi thực địa, quan sát và đo đạc rồi mới hình thành nhận định. Vai trò nào của thực tiễn được nhấn mạnh?', [
+    ['Thực tiễn là mục đích khi đem tri thức vào ứng dụng', 'Đó là giai đoạn vận dụng sau khi có tri thức. Đề nhấn thu dữ liệu trước.'],
+    ['Thực tiễn là tiêu chuẩn kiểm tra nhận định đã có', 'Đề chưa đưa ra một nhận định cũ đem kiểm nghiệm.'],
+    ['Thực tiễn cung cấp cơ sở và chất liệu nhận thức', null],
+    ['Thực tiễn là hệ quả trực tiếp của mọi nhận thức', 'Quan hệ trong ví dụ đi từ hoạt động thực tế tới tri thức, không theo chiều này.'],
+  ], 'Tập trung mũi tên thực địa → dữ liệu → nhận định. Quan trọng ở đây là vai trò cơ sở của thực tiễn.'],
+  [2, 'Tục ngữ “Thất bại là mẹ thành công” được minh họa bằng việc cửa hàng ghi nguyên nhân lỗ của lần bán thử, sửa cách nhập hàng rồi thử lại. Điều gì trực tiếp giúp cải thiện tri thức?', [
+    ['Sự lặp lại tự động biến thất bại thành thành công', 'Đề có bước phân tích và sửa, không phải cứ lặp lại là tốt lên.'],
+    ['Kết quả thực tiễn kiểm tra và giúp điều chỉnh nhận định', null],
+    ['Thay hình thức bán hàng làm mọi nội dung giữ nguyên', 'Tình huống nhắc thay cách nhập và kiểm tra, không chỉ thay vẻ ngoài.'],
+    ['Bất kỳ kết quả âm nào cũng là phủ định biện chứng', 'Một kết quả âm chưa chứng minh quá trình kế thừa và phát triển.'],
+  ], 'Chỗ cần đọc kỹ là ghi nhận nguyên nhân, sửa cách làm và thử lại. Thực tiễn kiểm tra và giúp điều chỉnh nhận thức.'],
+  [2, 'Chị Mai bán nhà, dùng tiền mua một cửa hàng. Năm đầu giá trị cửa hàng tăng, sau đó giảm dưới giá mua. Chỉ dựa vào đường giá này, kết luận triết học nào thận trọng nhất?', [
+    ['Giá đã vận động, chưa đủ căn cứ kết luận về phát triển', null],
+    ['Có phát triển vì giá đã tăng ở một giai đoạn ban đầu', 'Một đoạn tăng chưa đủ để đánh giá sự phát triển của cả quá trình và chất của đối tượng.'],
+    ['Không có vận động vì giá cuối kỳ thấp hơn giá mua', 'Vận động gồm mọi biến đổi, kể cả giảm giá.'],
+    ['Đã có phủ định của phủ định vì giá đi lên rồi đi xuống', 'Hai biến động về giá không đủ để xác định quá trình phủ định biện chứng có kế thừa.'],
+  ], 'Vận động bao gồm tăng lẫn giảm. Muốn nói phát triển phải xác định khuynh hướng đi lên của chính đối tượng và tiêu chí đánh giá, không chỉ nhìn một lần tăng.'],
+  [2, 'Một người bán nhà để mua cửa hàng, tin rằng nơi đó có thể sinh lời nếu đông khách. Sau khi mở, lượng khách thấp và phát sinh lỗ. Nếu đề hỏi riêng về lời lãi đã dự đoán, cặp nào phù hợp?', [
+    ['Nguyên nhân – kết quả, vì bán nhà đương nhiên sinh lỗ', 'Bán nhà xảy ra trước nhưng chưa đủ để nói đó là nguyên nhân trực tiếp gây lỗ.'],
+    ['Bản chất – hiện tượng, vì lợi nhuận dự kiến là bản chất', 'Dự kiến không tự động là mối liên hệ bản chất của việc kinh doanh.'],
+    ['Khả năng – hiện thực, vì khả năng có lãi chưa thành hiện thực', null],
+    ['Nội dung – hình thức, vì tiền bán nhà và cửa hàng là một', 'Hai loại tài sản không phải cặp nội dung và hình thức đang được hỏi.'],
+  ], 'Đủ tiền mua chỉ là một điều kiện. Khả năng có lãi còn phụ thuộc doanh thu, chi phí và lượng khách, nên chưa hóa thành kết quả thực.'],
+  [2, 'Sau ngày một cửa hàng đổi biển hiệu, doanh thu giảm. Cùng lúc đường bị rào và ít khách qua. Một người lập tức nói biển hiệu gây lỗ. Lập luận mắc lỗi nào rõ nhất?', [
+    ['Nhầm giữa hiện tượng doanh thu và bản chất doanh thu', 'Đề đang hỏi suy nguyên nhân từ thứ tự thời gian. Bản chất – hiện tượng không phải điểm chốt.'],
+    ['Xem việc rào đường là điều kiện nhưng bỏ qua giá bán', 'Cần xét thêm yếu tố, nhưng người này đã khẳng định nguyên nhân chỉ vì biển hiệu đổi trước.'],
+    ['Khẳng định mọi kết quả đều có nhiều nguyên nhân', 'Người này ngược lại quy hết về một yếu tố chưa được chứng minh.'],
+    ['Đồng nhất việc xảy ra trước với việc gây ra kết quả', null],
+  ], 'Nguyên nhân phải có tác động sinh ra kết quả. Cùng xuất hiện hoặc xảy ra trước chưa chứng minh được quan hệ đó.'],
+  [2, '“Thấy cây mà không thấy rừng” được dùng cho một báo cáo chỉ dựa vào một chỉ số để kết luận cả dự án thành công. Báo cáo thiếu yêu cầu nào trực tiếp nhất?', [
+    ['Quan điểm toàn diện khi xem xét các liên hệ', null],
+    ['Quan điểm lịch sử – cụ thể khi so sánh hai thời kỳ', 'Cũng cần bối cảnh nếu có, nhưng lỗi đề nêu trực tiếp là xem một mặt thay cho tổng thể.'],
+    ['Quan điểm phát triển khi dự đoán hướng đi lên', 'Tình huống chưa nói đến việc dự đoán khuynh hướng hay các giai đoạn.'],
+    ['Quan điểm thực tiễn khi bố trí một thử nghiệm', 'Lỗi có thể xảy ra ngay cả khi chỉ số lấy từ thực tế. Vấn đề là phạm vi xem xét quá hẹp.'],
+  ], 'Ví dụ nhắc nhìn các mối liên hệ và xác định vai trò chính, phụ thay vì dùng một chỉ số cho toàn bộ dự án.'],
+  [2, 'Từ câu “Đừng trông mặt mà bắt hình dong”, nhóm nghiên cứu không dùng một biểu hiện bề ngoài để kết luận ngay về cấu trúc sâu của đối tượng. Cặp phạm trù nào sát nhất?', [
+    ['Cái chung – cái riêng', 'Không có dữ kiện so sánh thuộc tính lặp lại qua nhiều cá thể.'],
+    ['Nội dung – hình thức', 'Hình thức là phương thức tổ chức nội dung. Đề hỏi từ biểu hiện đi tới mối liên hệ sâu.'],
+    ['Tất nhiên – ngẫu nhiên', 'Đề chưa yêu cầu phân biệt cái do liên hệ bên trong với cái lệ thuộc yếu tố bên ngoài.'],
+    ['Bản chất – hiện tượng', null],
+  ], 'Bản chất được biểu hiện qua hiện tượng, nhưng một hiện tượng riêng có thể phản ánh chưa đầy đủ hoặc chịu tác động hoàn cảnh.'],
+  [2, '“Chưa đỗ ông nghè đã đe hàng tổng” được liên hệ với việc nhóm công bố có giải trước khi kết quả được xác nhận. Sai lầm nào sát với cặp khả năng – hiện thực?', [
+    ['Coi cái có thể xảy ra như cái đã xảy ra', null],
+    ['Coi điều kiện đã hoàn thành là điều kiện vẫn thiếu', 'Đề chưa cho có kết quả đã xác nhận. Lỗi là xem trước kết quả như đã có.'],
+    ['Coi kết quả hiện tại tự nó là nguyên nhân của quá khứ', 'Tình huống không nói tác động ngược theo thời gian.'],
+    ['Coi mọi cái ngẫu nhiên đều đã thành tất nhiên', 'Câu hỏi không dựa vào mối liên hệ bên trong hay bên ngoài mà dựa vào tình trạng đã có hay chưa.'],
+  ], 'Dự đoán một kết quả không đồng nghĩa nó đã hiện hữu. Phải xem điều kiện và sự xuất hiện thực tế.'],
+  [2, 'Một hộ bỏ cách tưới lãng phí, lắp tưới nhỏ giọt nhưng giữ kinh nghiệm theo dõi độ ẩm và điều chỉnh nó cho phù hợp. Dữ kiện “giữ và cải biến” minh họa trực tiếp tính chất gì?', [
+    ['Tính ngẫu nhiên của việc đổi công nghệ', 'Ý hỏi phần được giữ có chọn lọc, không hỏi nguyên do bên ngoài làm xuất hiện việc đổi.'],
+    ['Tính kế thừa trong phủ định biện chứng', null],
+    ['Sự quay lại nguyên dạng của phương pháp cũ', 'Kinh nghiệm được cải biến và đặt trong cách làm mới.'],
+    ['Tính không thay đổi của chất qua một khoảng độ', 'Phương pháp tưới được thay đổi. Điều giữ lại chỉ là kinh nghiệm phù hợp.'],
+  ], 'Phủ định biện chứng có thể giữ lại và cải biến yếu tố tích cực của cái cũ để sử dụng trong hình thức mới.'],
+
+  [3, 'Máy pha mới cho phép quán phục vụ nhanh hơn. Sau đó chủ quán đổi cách phân ca và chia thưởng. Dữ kiện nào minh họa quan hệ sản xuất thay đổi?', [
+    ['Năng lực và kỹ thuật vận hành máy mới', 'Kỹ năng và kỹ thuật thuộc lực lượng sản xuất.'],
+    ['Bản thân máy pha mới thay cho thiết bị cũ', 'Công cụ lao động thuộc lực lượng sản xuất.'],
+    ['Cách phân ca và chia thưởng giữa những người làm', null],
+    ['Số ly có thể pha trong một giờ', 'Năng suất phản ánh năng lực sản xuất, chưa phải quan hệ giữa người với người.'],
+  ], 'Phân ca gợi tổ chức quản lý, chia thưởng gợi phân phối. Cả hai là mặt của quan hệ sản xuất.'],
+  [3, 'Một xóm chuyển từ làm nông sang dịch vụ. Sau một thời gian dài, nếp sinh hoạt cũng đổi theo, dù vài tập quán cũ vẫn giữ. Hai chi tiết lần lượt minh họa gì?', [
+    ['Tồn tại xã hội quy định ý thức, ý thức có thể lạc hậu', null],
+    ['Ý thức xã hội quyết định tồn tại xã hội và tính dự báo của ý thức', 'Nghề nghiệp đổi trước. Những nếp cũ còn lại chưa phải dự báo tương lai.'],
+    ['Ý thức xã hội hoàn toàn độc lập và cơ sở hạ tầng không tác động', 'Đề ghi nếp sinh hoạt có thay đổi theo, nên không thể nói độc lập hoàn toàn.'],
+    ['Kiến trúc thượng tầng luôn đổi ngay cùng hạ tầng và xóa bỏ tập quán', 'Đề có độ trễ và tập quán vẫn tồn tại.'],
+  ], 'Nhìn đúng thứ tự và độ trễ. Điều kiện sinh hoạt vật chất tác động tới ý thức, nhưng một số tập quán có thể tồn tại lâu hơn.'],
+  [3, 'Một quy định mới về thời gian tổ chức chợ làm các hộ đổi cách thuê quầy và tổ chức bán hàng. Xét chiều từ quy định đến quan hệ kinh tế, đây là gì?', [
+    ['Công cụ lao động quyết định năng suất lao động', 'Yếu tố khởi đầu là quy định xã hội, không phải thay công cụ.'],
+    ['Cơ sở hạ tầng tác động đến kiến trúc thượng tầng', 'Đó là chiều từ quan hệ kinh tế đến thiết chế hoặc quy định. Đề hỏi chiều ngược lại.'],
+    ['Tồn tại xã hội tự biến đổi mà không qua thiết chế', 'Tình huống nêu rõ thay đổi bắt đầu từ một quy định mới.'],
+    ['Kiến trúc thượng tầng tác động trở lại cơ sở hạ tầng', null],
+  ], 'Quy định thuộc phương diện quản lý, còn thuê quầy và tổ chức bán liên quan các quan hệ kinh tế chịu ảnh hưởng.'],
+  [3, '“Một cây làm chẳng nên non, ba cây chụm lại nên hòn núi cao” được ví với cả cộng đồng cùng góp sức sửa đường, sau khi một người đề xuất. Nếu hỏi ai trực tiếp biến chủ trương thành hoạt động rộng rãi, đáp án nào phù hợp?', [
+    ['Người đưa ra ý tưởng, vì đề xuất đồng nghĩa đã thực hiện', 'Khởi xướng có tác động, nhưng không thay thế người trực tiếp cùng thực hiện.'],
+    ['Quần chúng, vì hoạt động chung thực hiện công việc', null],
+    ['Tư liệu lao động, vì công cụ tự quyết định mục tiêu', 'Công cụ là điều kiện thực hiện, không phải chủ thể hoạt động.'],
+    ['Một cá nhân bất kỳ, vì kết quả không phụ thuộc phối hợp', 'Câu ca dao và dữ kiện nhấn sức của hoạt động phối hợp.'],
+  ], 'Cá nhân có thể khởi xướng và tổ chức. Hoạt động của cộng đồng trực tiếp thực hiện công việc.'],
+];
